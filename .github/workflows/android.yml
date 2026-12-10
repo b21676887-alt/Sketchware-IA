@@ -48,7 +48,7 @@ jobs:
     permissions:
       actions: write
     steps:
-      - name: Delete old artifacts (keep only 3 most recent)
+      - name: Delete old artifacts (keep only 20 most recent)
         uses: actions/github-script@v9
         with:
           script: |
@@ -62,10 +62,10 @@ jobs:
               new Date(b.created_at) - new Date(a.created_at)
             );
 
-            const toDelete = artifacts.artifacts.slice(3);
+            const toDelete = artifacts.artifacts.slice(20);
 
             console.log(`Total artifacts: ${artifacts.artifacts.length}`);
-            console.log(`Keeping: ${Math.min(artifacts.artifacts.length, 3)}`);
+            console.log(`Keeping: ${Math.min(artifacts.artifacts.length, 20)}`);
             console.log(`Deleting: ${toDelete.length}`);
 
             for (const artifact of toDelete) {
@@ -185,7 +185,7 @@ jobs:
       contents: write
     steps:
       - name: Download Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: apk-release-${{ needs.build.outputs.short_sha }}
           path: ./release-assets
@@ -195,7 +195,7 @@ jobs:
         shell: bash
         run: |
           release_tag="main-build-${{ github.run_id }}-${{ github.run_attempt }}-${{ needs.build.outputs.short_sha }}"
-          asset_name="Sketchware-IA-main-${{ needs.build.outputs.short_sha }}-run${{ github.run_number }}.apk"
+          asset_name="Sketchware-AI-main-${{ needs.build.outputs.short_sha }}-run${{ github.run_number }}.apk"
 
           echo "release_tag=${release_tag}" >> "$GITHUB_OUTPUT"
           echo "asset_name=${asset_name}" >> "$GITHUB_OUTPUT"
@@ -225,7 +225,7 @@ jobs:
           gh release create "${{ steps.release_meta.outputs.release_tag }}" \
             -R "${GITHUB_REPOSITORY}" \
             "./release-assets/${{ steps.release_meta.outputs.asset_name }}" \
-            --title "Development Build #${{ github.run_number }} (${{ needs.build.outputs.short_sha }})" \
+            --title "SketchwareAi Build #${{ github.run_number }} (${{ needs.build.outputs.short_sha }})" \
             --notes-file release-notes.md \
             --latest \
             --target "${GITHUB_SHA}"
@@ -238,7 +238,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Delete old releases (keep only 3 most recent)
+      - name: Delete old releases (keep only 20 most recent)
         uses: actions/github-script@v9
         with:
           script: |
@@ -252,10 +252,10 @@ jobs:
               new Date(b.created_at) - new Date(a.created_at)
             );
 
-            const toDelete = releases.slice(3);
+            const toDelete = releases.slice(20);
 
             console.log(`Total releases: ${releases.length}`);
-            console.log(`Keeping: ${Math.min(releases.length, 3)}`);
+            console.log(`Keeping: ${Math.min(releases.length, 20)}`);
             console.log(`Deleting: ${toDelete.length}`);
 
             for (const release of toDelete) {
