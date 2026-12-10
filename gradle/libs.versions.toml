@@ -16,7 +16,7 @@ libsu = "6.0.0"
 dependencyresolver = "05ec26af0b"
 ecj = "3.26.0"
 exifinterface = "1.4.2"
-filepicker = "74526bea66"
+filepicker = "869c18f9e4"
 firebaseCrashlyticsPlugin = "3.0.8"
 flexbox = "3.0.0"
 glide = "5.0.9"
@@ -26,7 +26,7 @@ insetter = "0.6.1"
 javaparserSymbolSolver = "3.28.2"
 json = "20260814"
 junit = "4.13.2"
-kotlincForSketchware = "2.1.21_rc3"
+kotlincForSketchware = "2.3.21"
 kotlinCompiler = "2.1.21"
 kotlinGradlePlugin = "2.4.20"
 lottie = "6.7.1"
@@ -38,7 +38,7 @@ okio = "3.18.2"
 preference = "1.2.1"
 proguardCore = "9.0.2"
 protobufJava = "3.25.6"
-r8 = "8.11.18"
+r8 = "9.4.26"
 recyclerview = "1.4.0"
 scpkixJdk15on = "1.47.0.2"
 sdklib = "25.3.0"
@@ -98,7 +98,7 @@ ecj = { module = "org.eclipse.jdt:ecj", version.ref = "ecj" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 
 kotlin-compiler = { module = "org.jetbrains.kotlin:kotlin-compiler", version.ref = "kotlinCompiler" }
-kotlinc-for1-sketchware = { module = "com.github.waelchateur:kotlinc-for-sketchware", version.ref = "kotlincForSketchware" }
+kotlinc-for1-sketchware = { module = "com.github.PranavPurwar:kotlinc-android", version.ref = "kotlincForSketchware" }
 
 nb-javac-android = { module = "io.github.itsaky:nb-javac-android", version.ref = "nbJavacAndroid" }
 
