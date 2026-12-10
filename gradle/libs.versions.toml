@@ -31,7 +31,6 @@ kotlinCompiler = "2.1.21"
 kotlinGradlePlugin = "2.4.20"
 lottie = "6.7.1"
 material = "1.14.0"
-nbJavacAndroid = "17.0.0.3"
 okhttp = "5.5.0"
 paging = "3.5.0"
 okio = "3.18.2"
@@ -100,7 +99,7 @@ gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 kotlin-compiler = { module = "org.jetbrains.kotlin:kotlin-compiler", version.ref = "kotlinCompiler" }
 kotlinc-for1-sketchware = { module = "com.github.PranavPurwar:kotlinc-android", version.ref = "kotlincForSketchware" }
 
-nb-javac-android = { module = "io.github.itsaky:nb-javac-android", version.ref = "nbJavacAndroid" }
+
 
 okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
 okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
