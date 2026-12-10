@@ -133,6 +133,9 @@ public class ResourcesEditorActivity extends BaseAppCompatActivity {
 
         setupViewPager();
         startBackgroundTask();
+        
+                // إجبار النظام على إعادة رسم قائمة الخيارات للتأكد من تحديث ظهور الخيارات المعتمدة على الـ variant
+        invalidateOptionsMenu();
     }
 
     private void setupListeners() {

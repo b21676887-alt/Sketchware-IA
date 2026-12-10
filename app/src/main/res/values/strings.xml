@@ -2540,7 +2540,7 @@ Please try again later"</string>
     <string name="about_jointelegram">Join our Telegram</string>
 
     <!--  links  -->
-    <string name="link_github_release">https://github.com/FabioSilva11/Sketchware-IA/releases</string>
+    <string name="link_github_release">https://github.com/b21676887-alt/Sketchware-IA/releases</string>
     <string name="link_docs_url">https://t.me/sketcware_ia</string>
     <string name="link_youtube_url">https://youtube.com/@sketchware-ia?si=C4xJ-0xfeXxUnnB7</string>
     <string name="link_telegram_invite">https://t.me/sketcware_ia</string>
@@ -2548,13 +2548,13 @@ Please try again later"</string>
     <string name="title_discord_community">Discord</string>
     <string name="link_discord_invite">https://t.me/sketcware_ia</string>
 
-    <string name="link_github_commits_url"><![CDATA[https://api.github.com/repos/FabioSilva11/Sketchware-IA/commits?per_page=%1$s&page=%2$s]]></string>
-    <string name="link_github_main_commit_url">https://api.github.com/repos/FabioSilva11/Sketchware-IA/commits/main</string>
-    <string name="link_github_contributors_url">https://api.github.com/repos/FabioSilva11/Sketchware-IA/contributors?per_page=100</string>
-    <string name="link_github_releases_url">https://api.github.com/repos/FabioSilva11/Sketchware-IA/releases?per_page=25</string>
+    <string name="link_github_commits_url"><![CDATA[https://api.github.com/repos/b21676887-alt/Sketchware-IA/commits?per_page=%1$s&page=%2$s]]></string>
+    <string name="link_github_main_commit_url">https://api.github.com/repos/b21676887-alt/Sketchware-IA/commits/main</string>
+    <string name="link_github_contributors_url">https://api.github.com/repos/b21676887-alt/Sketchware-IA/contributors?per_page=100</string>
+    <string name="link_github_releases_url">https://api.github.com/repos/b21676887-alt/Sketchware-IA/releases?per_page=25</string>
     <string name="github_api_error_message">Something went wrong. Please wait and try again.</string>
     <string name="github_api_date_unavailable">Date unavailable</string>
-    <string name="link_github_url">https://github.com/FabioSilva11/Sketchware-IA</string>
+    <string name="link_github_url">https://github.com/b21676887-alt/Sketchware-IA</string>
     <string name="link_sw_assist">https://play.google.com/store/apps/details?id=com.w3wide.swassist</string>
     <string name="change_launcher_activity_dialog_title">Launcher Activity</string>
     <string name="common_word_add_activtiy">Add Activity</string>

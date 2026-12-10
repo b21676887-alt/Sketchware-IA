@@ -131,6 +131,7 @@ public class ColorPickerDialog extends PopupWindow {
             l = k;
             m = 0;
         } else if (color.startsWith("#")) {
+          try {
             int colorInt = Color.parseColor(color);
             for (int groupIndex = 0; groupIndex < colorGroups.size(); ++groupIndex) {
                 ColorBean[] colorBeans = colorGroups.get(groupIndex);
@@ -144,6 +145,12 @@ public class ColorPickerDialog extends PopupWindow {
                     }
                 }
             }
+          } catch (Exception e) {
+				// في حال وجود كود غير مكتمل أو غير صالح مثل #a
+				k = 0;
+				l = 0;
+				m = -1;
+		  }
         } else if (color.startsWith("@color/")) {
             k = 1;
             l = 1;
